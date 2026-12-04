@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/shivamsingh-007/Leetcode_solutions/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/shivamsingh-007/Leetcode_solutions/tree/master/0485-max-consecutive-ones) |
 | [0486-predict-the-winner](https://github.com/shivamsingh-007/Leetcode_solutions/tree/master/0486-predict-the-winner) |
+| [0622-design-circular-queue](https://github.com/ItWasYou-SAM/Leetcode_solutions/tree/master/0622-design-circular-queue) |
 | [0704-binary-search](https://github.com/shivamsingh-007/Leetcode_solutions/tree/master/0704-binary-search) |
 | [0789-escape-the-ghosts](https://github.com/shivamsingh-007/Leetcode_solutions/tree/master/0789-escape-the-ghosts) |
 | [0875-koko-eating-bananas](https://github.com/shivamsingh-007/Leetcode_solutions/tree/master/0875-koko-eating-bananas) |
@@ -467,6 +468,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0141-linked-list-cycle](https://github.com/shivamsingh-007/Leetcode_solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/ItWasYou-SAM/Leetcode_solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0206-reverse-linked-list](https://github.com/ItWasYou-SAM/Leetcode_solutions/tree/master/0206-reverse-linked-list) |
+| [0622-design-circular-queue](https://github.com/ItWasYou-SAM/Leetcode_solutions/tree/master/0622-design-circular-queue) |
 | [0876-middle-of-the-linked-list](https://github.com/shivamsingh-007/Leetcode_solutions/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/shivamsingh-007/Leetcode_solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Tournament Sort
@@ -521,6 +523,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/ItWasYou-SAM/Leetcode_solutions/tree/master/0232-implement-queue-using-stacks) |
 | [0239-sliding-window-maximum](https://github.com/shivamsingh-007/Leetcode_solutions/tree/master/0239-sliding-window-maximum) |
+| [0622-design-circular-queue](https://github.com/ItWasYou-SAM/Leetcode_solutions/tree/master/0622-design-circular-queue) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/ItWasYou-SAM/Leetcode_solutions/tree/master/0950-reveal-cards-in-increasing-order) |
 | [2073-time-needed-to-buy-tickets](https://github.com/ItWasYou-SAM/Leetcode_solutions/tree/master/2073-time-needed-to-buy-tickets) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/shivamsingh-007/Leetcode_solutions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -575,4 +578,5 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/ItWasYou-SAM/Leetcode_solutions/tree/master/0232-implement-queue-using-stacks) |
+| [0622-design-circular-queue](https://github.com/ItWasYou-SAM/Leetcode_solutions/tree/master/0622-design-circular-queue) |
 <!---LeetCode Topics End-->
